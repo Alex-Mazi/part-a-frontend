@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Course Details | IT Library</title>
+
+    <link rel="icon" href="assets/img/thumbnails/logo.ico">
+
+    <!-- CSS-->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Lexend:wght@100..900&display=swap"
+        rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+    <header>
+    <button id="menu-btn">☰</button>
+      <img src="assets/img/thumbnails/logo.png" alt="logo" />
+    <h1>IT LIBRARY</h1>
+  </header>
+
+    <nav id="side-menu">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="books.html">Books</a>
+        <a href="videos.html">Videos</a>
+        <a href="about.html">About</a>
+        <a href="register.html">Register</a>
+    </nav>
+
+    <div id="overlay"></div>
+
+    <main>
+        <section id="course-hero">
+
+            <!-- LEFT: VISUAL -->
+            <div class="hero-visual">
+                <img id="course-image" alt="" loading="lazy" decoding="async">
+
+            </div>
+
+            <!-- RIGHT: INFO -->
+            <div class="course-meta">
+                <h2 id="course-title"></h2>
+                <p id="course-category"></p>
+
+                <div id="course-facts">
+                    <div class="fact">
+                        <span class="fact-label">
+                            <svg class="fact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+                                <path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                            Duration
+                        </span>
+                        <span id="fact-duration"></span>
+                    </div>
+
+                    <div class="fact">
+                        <span class="fact-label">
+                            <svg class="fact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="4" y="10" width="4" height="8" fill="currentColor" />
+                                <rect x="10" y="6" width="4" height="12" fill="currentColor" />
+                                <rect x="16" y="3" width="4" height="15" fill="currentColor" />
+                            </svg>
+                            Level
+                        </span>
+                        <span id="fact-level"></span>
+                    </div>
+
+                    <div class="fact recommended">
+                        <span class="fact-label">
+                            <svg class="fact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2l3 6 6 .9-4.5 4.4 1 6.2L12 16l-5.5 3.5 1-6.2L3 8.9 9 8z"
+                                    fill="currentColor" />
+                            </svg>
+                            Status
+                        </span>
+
+                        <span id="fact-recommended"></span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="course-content-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="course-left">
+
+                <div class="content-card">
+                    <h3>ABOUT COURSE</h3>
+                    <section id="course-description">
+                        <p id="course-description-text"></p>
+                    </section>
+                </div>
+
+                <div class="content-card">
+                    <section id="course-outcomes">
+                        <h3>What Will I Learn ?</h3>
+                        <ul id="outcomes-list"></ul>
+                    </section>
+                </div>
+
+                <h3 class="section-title">RELATED COURSES</h3>
+
+                <section id="related-courses" class="content-card highlight-card">
+                    <p class="section-hint">
+                        Courses from the same category you might find useful.
+                    </p>
+
+                    <div class="carousel related-carousel">
+                        <div class="carousel-track"></div>
+
+                        <button class="carousel-btn prev" aria-label="Previous course">‹</button>
+                        <button class="carousel-btn next" aria-label="Next course">›</button>
+                    </div>
+                </section>
+
+                <section id="mobile-related" class="mobile-related">
+                    <div class="mobile-related-header">
+                        <button class="mobile-related-tab active" data-target="courses">
+                            RELATED COURSES
+                        </button>
+                        <button class="mobile-related-tab" data-target="books">
+                            BOOK RECOMMENDATIONS
+                        </button>
+                    </div>
+
+                    <div class="mobile-related-body"></div>
+
+                </section>
+
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="course-right content-card sidebar-card">
+
+                <!-- A COURSE BY -->
+                <div class="sidebar-section instructor-section">
+                    <h4>A COURSE BY</h4>
+
+                    <div class="instructor-info">
+                        <img id="teacher-image" alt="" loading="lazy" decoding="async">
+                        <div>
+                            <p id="teacher-name"></p>
+                            <span class="teacher-role">Instructor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-divider"></div>
+
+                <!-- REQUIREMENTS -->
+                <div class="sidebar-section">
+                    <h4>REQUIREMENTS</h4>
+                    <ul id="prerequisites-list"></ul>
+                </div>
+
+                <!-- TOPICS -->
+                <div class="sidebar-section">
+                    <h4>TOPICS COVERED</h4>
+                    <div id="topics-container"></div>
+                </div>
+
+                <!-- BOOK RECOMMENDATIONS-->
+                <div class="sidebar-section book-recommendations">
+                    <h4>BOOK RECOMMENDATIONS</h4>
+                    <ul class="book-list"></ul>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        Copyright © 2025 Mazi Perifana - All rights reserved
+    </footer>
+
+    <script src="assets/js/data/courses-list.js" defer></script>
+    <script src="assets/js/data/books-list.js" defer></script>
+    <script src="assets/js/data/course-details.js" defer></script>
+
+    <script src="assets/js/ui/carousel.js" defer></script>
+    <script src="assets/js/ui/menu.js" defer></script>
+
+</body>
+
+</html>
